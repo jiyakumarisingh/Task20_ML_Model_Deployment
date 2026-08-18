@@ -1,0 +1,7 @@
+Flask
+joblib
+scikit-learn
+pydantic
+requests
+pytest
+pandas
